@@ -1,4 +1,4 @@
-Aqui está a tabela DREAD preenchida com base nas ameaças que você mencionou:
+
 
 | Ameaça                                                                                 | D | R | E | A | D | RISCO  |
 |----------------------------------------------------------------------------------------|---|---|---|---|---|--------|
